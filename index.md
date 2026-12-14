@@ -3,6 +3,24 @@ title: K1CHUU
 ---
 
 <style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --dim: #6b6b6b;
+    --accent: #0a7d3b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0b0d0b;
+      --fg: #b8f5b0;
+      --dim: #5b7a57;
+      --accent: #7dff6b;
+    }
+  }
+  body {
+    background: var(--bg) !important;
+    color: var(--fg) !important;
+  }
   .term {
     max-width: 680px;
     margin: 0 auto;
@@ -12,6 +30,7 @@ title: K1CHUU
     background: none;
     border: none;
     padding: 0;
+    color: var(--fg);
     font-family: "JetBrains Mono", "Fira Code", ui-monospace, Menlo, Consolas, monospace;
     font-size: clamp(12px, 1.6vw, 15px);
     line-height: 1.5;
@@ -19,7 +38,7 @@ title: K1CHUU
     overflow-x: auto;
   }
   .term pre a {
-    color: inherit;
+    color: var(--accent);
     border-bottom: 1px dashed currentColor;
     text-decoration: none;
   }
@@ -29,12 +48,13 @@ title: K1CHUU
   .term img {
     display: block;
     margin: 0 auto 1rem;
+    border-color: var(--dim) !important;
   }
 </style>
 
 <div class="term">
 
-<img src="https://avatars.githubusercontent.com/u/181174598" alt="K1CHUU" width="120" style="border-radius: 50%; border: 1px solid #5b7a57;">
+<img src="https://avatars.githubusercontent.com/u/181174598" alt="K1CHUU" width="120" style="border-radius: 50%; border: 1px solid var(--dim);">
 
 <pre>
 ┌──┤ WHOAMI ├─────────▰▰▰
