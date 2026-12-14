@@ -1,8 +1,10 @@
+<p align="center">
+  <img src="https://avatars.githubusercontent.com/u/181174598" alt="K1CHUU" width="120" style="border-radius: 50%; border: 1px solid #5b7a57;">
+</p>
+
 ## K1CHUU
 
 **Cyber Detective** · Open Source Security Tool Developer
-
-`STATUS: ONLINE`
 
 ---
 
