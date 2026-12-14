@@ -1,6 +1,40 @@
-<p align="center">
-  <img src="https://avatars.githubusercontent.com/u/181174598" alt="K1CHUU" width="120" style="border-radius: 50%; border: 1px solid #5b7a57;">
-</p>
+---
+title: K1CHUU
+---
+
+<style>
+  .term {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 1rem;
+  }
+  .term pre {
+    background: none;
+    border: none;
+    padding: 0;
+    font-family: "JetBrains Mono", "Fira Code", ui-monospace, Menlo, Consolas, monospace;
+    font-size: clamp(12px, 1.6vw, 15px);
+    line-height: 1.5;
+    white-space: pre;
+    overflow-x: auto;
+  }
+  .term pre a {
+    color: inherit;
+    border-bottom: 1px dashed currentColor;
+    text-decoration: none;
+  }
+  .term pre a:hover {
+    text-decoration: underline;
+  }
+  .term img {
+    display: block;
+    margin: 0 auto 1rem;
+  }
+</style>
+
+<div class="term">
+
+<img src="https://avatars.githubusercontent.com/u/181174598" alt="K1CHUU" width="120" style="border-radius: 50%; border: 1px solid #5b7a57;">
 
 <pre>
 ┌──┤ WHOAMI ├─────────▰▰▰
@@ -39,3 +73,5 @@
 │
 └───────────────────────────────▰▰▰
 </pre>
+
+</div>
