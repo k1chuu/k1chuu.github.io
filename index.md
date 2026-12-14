@@ -1,6 +1,6 @@
-![k1chuu_pfp](https://avatars.githubusercontent.com/u/181174598)
+[![K1CHUU](https://avatars.githubusercontent.com/u/181174598?v=4&s=200)](https://github.com/k1chuu)
 
-### Kishore
+# Kishore
 
 Open Source Security Tool Developer
 
