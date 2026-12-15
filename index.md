@@ -12,7 +12,7 @@ title: K1CHUU
 
 Turn hours of manual work into seconds of automation.
 
-### `[Links]`
+### `[ >_ Links ]`
 
 &nbsp;
 [**GitHub**](https://github.com/k1chuu)
@@ -27,6 +27,6 @@ Turn hours of manual work into seconds of automation.
 [**Email**](mailto:pingkishore@proton.me)
 
 &nbsp;
-`[ EOF ] k1chuu.github.io`
+`[ EOF ] k1chuu © `
 
 </div>
