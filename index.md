@@ -6,30 +6,13 @@
 
 Open Source Security Tool Developer
 
-</div>
+### `>_ LINKS`
 
----
+[`[ GitHub ]`](https://github.com/k1chuu)
+[`[ X ]`](https://x.com/k1chuu)
+[`[ LinkedIn ]`](https://linkedin.com/in/k1chuu)
+[`[ Email ]`](mailto:pingkishore@proton.me)
 
-<div align="center" markdown="1">
-
-[**GitHub**](https://github.com/k1chuu)
-
-[**X**](https://x.com/k1chuu)
-
-[**LinkedIn**](https://linkedin.com/in/k1chuu)
-
-[**Blog**](/blog)
-
-[**Jailbreaking LLMs**](https://k1chuu.github.io/post/jailbreaking-deepseek)
-
-[**Email**](mailto:pingkishore@proton.me)
-
-</div>
-
----
-
-<div align="center" markdown="1">
-
-<sub>k1chuu.github.io</sub>
+`[ EOF ] k1chuu.github.io`
 
 </div>
