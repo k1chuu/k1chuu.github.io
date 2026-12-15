@@ -13,23 +13,18 @@ title: K1CHUU
 Turn hours of manual work into seconds of automation.
 
 &nbsp;
-
 [**GitHub**](https://github.com/k1chuu)
 
 &nbsp;
-
 [**X**](https://x.com/k1chuu)
 
 &nbsp;
-
 [**LinkedIn**](https://linkedin.com/in/k1chuu)
 
 &nbsp;
-
 [**Email**](mailto:pingkishore@proton.me)
 
 &nbsp;
-
 `[ EOF ] k1chuu.github.io`
 
 </div>
