@@ -13,6 +13,4 @@ Open Source Security Tool Developer
 [`[ LinkedIn ]`](https://linkedin.com/in/k1chuu)
 [`[ Email ]`](mailto:pingkishore@proton.me)
 
-`[ EOF ] k1chuu.github.io`
-
 </div>
