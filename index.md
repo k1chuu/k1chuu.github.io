@@ -8,9 +8,9 @@ Open Source Security Tool Developer
 
 ### `>_ LINKS`
 
-[`[ GitHub ]`](https://github.com/k1chuu)
-[`[ X ]`](https://x.com/k1chuu)
-[`[ LinkedIn ]`](https://linkedin.com/in/k1chuu)
-[`[ Email ]`](mailto:pingkishore@proton.me)
+- [`[ GitHub ]`](https://github.com/k1chuu)
+- [`[ X ]`](https://x.com/k1chuu)
+- [`[ LinkedIn ]`](https://linkedin.com/in/k1chuu)
+- [`[ Email ]`](mailto:pingkishore@proton.me)
 
 </div>
