@@ -10,6 +10,8 @@ title: K1CHUU
 
 Turn hours of manual work into seconds of automation.
 
+---
+
 ### `▸ LINKS`
 
 [![GitHub](https://img.shields.io/badge/GitHub-k1chuu-00f0ff?style=flat-square&logo=github&labelColor=0a0a0f)](https://github.com/k1chuu)
