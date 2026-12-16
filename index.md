@@ -50,6 +50,11 @@ layout: default
     display: block;
     margin: 0 auto 1rem;
   }
+.site-header,
+.site-title {
+  display: none !important;
+}
+  
 </style>
 
 <div class="term">
