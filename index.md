@@ -1,25 +1,26 @@
 ---
-title: K1CHUU
+layout: default
 ---
 
 <style>
   :root {
     --bg: #ffffff;
-    --fg: #1a1a1a;
-    --dim: #6b6b6b;
-    --accent: #0a7d3b;
+    --fg: #000000;
+    --dim: #777777;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #0b0d0b;
-      --fg: #b8f5b0;
-      --dim: #5b7a57;
-      --accent: #7dff6b;
+      --bg: #000000;
+      --fg: #ffffff;
+      --dim: #888888;
     }
   }
   body {
     background: var(--bg) !important;
     color: var(--fg) !important;
+  }
+  .site-header {
+    display: none !important;
   }
   .term {
     max-width: 680px;
@@ -38,7 +39,7 @@ title: K1CHUU
     overflow-x: auto;
   }
   .term pre a {
-    color: var(--accent);
+    color: var(--fg);
     border-bottom: 1px dashed currentColor;
     text-decoration: none;
   }
@@ -48,7 +49,6 @@ title: K1CHUU
   .term img {
     display: block;
     margin: 0 auto 1rem;
-    border-color: var(--dim) !important;
   }
 </style>
 
