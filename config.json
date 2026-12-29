@@ -1,0 +1,165 @@
+{
+  "site": {
+    "title": "k1chuu",
+    "footerText": "Made With ♡"
+  },
+  "profile": {
+    "name": "k1chuu",
+    "greeting": "Hey, I'm k1chuu",
+    "subtitle": "Creative Engineer",
+    "logo": "./pfp.png",
+    "logoAlt": "k1chuu logo"
+  },
+  "socials": [
+    {
+      "id": "x",
+      "label": "X (Twitter)",
+      "icon": "x",
+      "url": "https://x.com/k1chuuuu",
+      "enabled": true
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/k1chuu",
+      "enabled": true
+    },
+    {
+      "id": "reddit",
+      "label": "Reddit",
+      "icon": "reddit",
+      "url": "https://reddit.com/u/k1chuuu",
+      "enabled": true
+    },
+    {
+      "id": "hiringcafe",
+      "label": "Hiring Cafe",
+      "icon": "hiringcafe",
+      "url": "https://hiring.cafe",
+      "enabled": true
+    }
+  ],
+  "recentWorks": {
+    "title": "Recent Works",
+    "items": [
+      {
+        "title": "AI Workflow Automation Suite",
+        "shortTitle": "AI Automation",
+        "subtitle": "n8n, Claude & Python webhooks.",
+        "badge": "Live",
+        "tag": "n8n & LLMs / 2026",
+        "summary": "End-to-end automated pipelines connecting Claude, GPT, and Python webhooks to turn hours of manual work into seconds.",
+        "role": "Automation Engineer",
+        "outcome": "Saved 15+ hrs/week manually",
+        "accent": "from-amber-200 to-orange-100",
+        "cardStyle": "left",
+        "link": "https://github.com/k1chuu"
+      },
+      {
+        "title": "Cyber Investigation Toolkit",
+        "shortTitle": "OSINT & Triage",
+        "subtitle": "Rapid Incident Analysis",
+        "badge": "Toolkit",
+        "tag": "Cyber Investigation / 2025",
+        "summary": "OSINT and digital forensics triage workflow built for structured evidence gathering and rapid incident analysis.",
+        "role": "Cyber Investigator & Builder",
+        "outcome": "Faster case triage workflow",
+        "accent": "from-neutral-200 to-neutral-100",
+        "cardStyle": "center",
+        "link": "https://github.com/k1chuu"
+      },
+      {
+        "title": "SaaS Product & Webflow Build",
+        "shortTitle": "SaaS & Webflow",
+        "subtitle": "Dashboard",
+        "badge": "UI/UX",
+        "tag": "UI/UX & Webflow / 2025",
+        "summary": "Complete brand direction, Figma design system, and responsive Webflow deployment built for clarity and conversion.",
+        "role": "Product Designer & Webflow Dev",
+        "outcome": "Responsive launch & CMS ready",
+        "accent": "from-blue-200 to-indigo-100",
+        "cardStyle": "right",
+        "link": "https://github.com/k1chuu"
+      }
+    ]
+  },
+  "services": {
+    "title": "Services",
+    "items": [
+      {
+        "label": "AI Automation",
+        "rotate": -10
+      },
+      {
+        "label": "UI/UX Design",
+        "rotate": 14
+      },
+      {
+        "label": "Webflow",
+        "rotate": -16
+      },
+      {
+        "label": "Workflows",
+        "rotate": -5
+      },
+      {
+        "label": "LLM Apps",
+        "rotate": 12
+      }
+    ]
+  },
+  "tools": {
+    "title": "Tools I use",
+    "items": [
+      {
+        "name": "Figma",
+        "icon": "figma",
+        "rotate": 0,
+        "url": "https://figma.com"
+      },
+      {
+        "name": "n8n",
+        "icon": "n8n",
+        "rotate": 0,
+        "url": "https://n8n.io"
+      },
+      {
+        "name": "Notion",
+        "icon": "notion",
+        "rotate": 0,
+        "url": "https://notion.so"
+      },
+      {
+        "name": "Python",
+        "icon": "python",
+        "rotate": 0,
+        "url": "https://python.org"
+      },
+      {
+        "name": "Claude",
+        "icon": "claude",
+        "rotate": 0,
+        "url": "https://claude.ai"
+      },
+      {
+        "name": "Illustrator",
+        "icon": "illustrator",
+        "rotate": 0,
+        "url": "https://adobe.com/illustrator"
+      }
+    ]
+  },
+  "collab": {
+    "heading": "Let's collab!",
+    "description": "Let's turn your idea into reality with AI automation and design!",
+    "buttonLabel": "Send a message now!"
+  },
+  "contact": {
+    "heading": "Let's work together",
+    "subheading": "Drop a quick note and I'll get back to you within 24 hours.",
+    "email": "pingkishore@proton.me",
+    "formEndpoint": "",
+    "successMessage": "Message sent! Thanks for reaching out — I'll be in touch soon."
+  }
+}
